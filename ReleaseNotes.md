@@ -1,5 +1,11 @@
 ﻿# Mile.Uefi Release Notes
 
+**Mile.Uefi 1.0.2053.0**
+
+- Provide UEFI Specification definitions based on [EDK II 202611 Release].
+
+[EDK II 202605 Release]: https://github.com/tianocore/edk2/tree/edk2-stable202611
+
 **Mile.Uefi 1.0.1966.0**
 
 - Provide UEFI Specification definitions based on [EDK II 202608 Release].
